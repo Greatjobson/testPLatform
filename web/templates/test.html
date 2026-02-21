@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.Category}} тест</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <a class="back" href="/">← Back</a>
+        <h1>{{.Category}} Test</h1>
+        <div id="progress" class="progress">
+            <div class="progress-text">Correct: <span id="correct-count">0</span> / <span id="total-count">0</span></div>
+            <div class="progress-bar">
+                <div id="progress-bar-fill"></div>
+            </div>
+        </div>
+        <div id="quiz" data-category="{{.Category}}">
+            <div id="question-area"></div>
+            <div id="options-area"></div>
+            <div id="hint-area" class="hint-area"></div>
+            <div id="feedback-area"></div>
+            <div id="nav-area" class="nav-area"></div>
+            <div id="controls-area"></div>
+        </div>
+        <div id="results" class="hidden"></div>
+    </div>
+    <script src="/static/test.js"></script>
+</body>
+</html>

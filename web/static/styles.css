@@ -1,0 +1,284 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #121212;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 24px 16px 36px;
+}
+
+h1 {
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tab {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: #1e1e1e;
+    border: 1px solid #3a3a3a;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.tab:hover {
+    border-color: #5a5a5a;
+}
+
+.back {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.progress {
+    margin: 12px 0 18px;
+}
+
+.progress-text {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.progress-bar {
+    background: #2a2a2a;
+    border-radius: 999px;
+    height: 10px;
+    overflow: hidden;
+}
+
+#progress-bar-fill {
+    background: #4caf50;
+    height: 10px;
+    width: 0;
+    transition: width 0.2s ease-in-out;
+}
+
+#question-area {
+    margin-bottom: 10px;
+}
+
+.question-number {
+    font-size: 12px;
+    color: #c7c7c7;
+    margin-bottom: 6px;
+}
+
+.question-text {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#options-area {
+    margin-top: 16px;
+    display: grid;
+    gap: 8px;
+}
+
+.option-button {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #3a3a3a;
+    background: #1e1e1e;
+    cursor: pointer;
+    text-align: left;
+    font-size: 14px;
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    gap: 8px;
+    align-items: start;
+    color: #ffffff;
+}
+
+.option-label {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.option-text {
+    line-height: 1.4;
+}
+
+.option-button:hover {
+    border-color: #5a5a5a;
+}
+
+.option-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.option-correct {
+    border-color: #4caf50;
+    background: #1f2b22;
+}
+
+.option-wrong {
+    border-color: #ef5350;
+    background: #2b1d1d;
+}
+
+#feedback-area {
+    margin-top: 16px;
+    display: grid;
+    gap: 10px;
+}
+
+.feedback {
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.feedback.correct {
+    background: #1d2b20;
+    color: #9ee5b0;
+}
+
+.feedback.wrong {
+    background: #2b1d1d;
+    color: #f5a3a3;
+}
+
+.reveal {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #1e1e1e;
+    border: 1px dashed #3a3a3a;
+}
+
+.explanation {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #1e1e1e;
+    border: 1px solid #333333;
+    font-size: 13px;
+}
+
+#controls-area {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.primary-button {
+    background: #1f6feb;
+    color: #ffffff;
+}
+
+.secondary-button {
+    background: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #3a3a3a;
+}
+
+.next-button {
+    margin-left: auto;
+}
+
+.hidden {
+    display: none;
+}
+
+.option-selected {
+    border-color: #1f6feb;
+    background: #1b2a45;
+}
+
+.nav-area {
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(32px, 1fr));
+    gap: 6px;
+}
+
+.nav-cell {
+    border: 1px solid #3a3a3a;
+    background: #1e1e1e;
+    border-radius: 6px;
+    padding: 6px 0;
+    font-size: 12px;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.nav-cell.active {
+    border-color: #1f6feb;
+    background: #1b2a45;
+    font-weight: 600;
+}
+
+.nav-cell.answered {
+    border-color: #4caf50;
+    background: #1f2b22;
+}
+
+.hint-area {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #1e1e1e;
+    border: 1px solid #333333;
+    font-size: 13px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.hint-area.revealed {
+    border-color: #4caf50;
+}
+
+#results {
+    margin-top: 24px;
+    display: grid;
+    gap: 12px;
+}
+
+.result-summary {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.result-card {
+    background: #1e1e1e;
+    border-radius: 10px;
+    border: 1px solid #333333;
+    padding: 12px;
+    display: grid;
+    gap: 6px;
+}
+
+.result-card.correct {
+    border-color: #4caf50;
+}
+
+.result-card.wrong {
+    border-color: #ef5350;
+}
+
+.result-status {
+    font-weight: 600;
+}
